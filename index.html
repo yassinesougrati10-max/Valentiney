@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Binôme 💘</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 400px;
+}
+
+img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.2s;
+}
+
+#yes {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+#yes:hover {
+  transform: scale(1.1);
+}
+
+#no {
+  background-color: #eee;
+}
+
+#message {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #ff4d6d;
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <img src="IMG_7628.jpeg" alt="Us 💘">
+
+  <h2>Binôme, would you be my Valentine? 💘</h2>
+
+  <button id="yes">Yes 💖</button>
+  <button id="no">No 😅</button>
+
+  <div id="message"></div>
+
+</div>
+
+<script>
+const yesBtn = document.getElementById("yes");
+const noBtn = document.getElementById("no");
+const message = document.getElementById("message");
+
+noBtn.addEventListener("click", () => {
+  const x = Math.random() * 200 - 100;
+  const y = Math.random() * 200 - 100;
+  noBtn.style.transform = `translate(${x}px, ${y}px)`;
+});
+
+yesBtn.addEventListener("click", () => {
+  message.innerHTML = "Yaaay 💘 Best Valentine ever!";
+});
+</script>
+
+</body>
+</html>
